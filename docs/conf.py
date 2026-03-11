@@ -21,8 +21,8 @@ if os.environ.get("READTHEDOCS"):
 
     os.chdir("..")
     subprocess.run("python buildpre.py".split(" "))
-    subprocess.run("python build.py clean".split(" "))
-    subprocess.run("python build.py build_ext --inplace --force".split(" "))
+    subprocess.run("python build_ext.py clean".split(" "))
+    subprocess.run("python build_ext.py build_ext --inplace --force".split(" "))
 
 # -- Project information -----------------------------------------------------
 

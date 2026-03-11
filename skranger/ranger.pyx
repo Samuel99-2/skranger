@@ -14,6 +14,9 @@ from libcpp.vector cimport vector
 
 from skranger cimport ranger_
 
+# Initialize NumPy C-API for the extension module.
+np.import_array()
+
 
 cdef class DataNumpy:
     """Cython wrapper for DataNumpy C++ class in ``DataNumpy.h``.

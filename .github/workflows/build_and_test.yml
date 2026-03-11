@@ -67,7 +67,7 @@ jobs:
         poetry run pip install -U pip wheel
         poetry run pip install setuptools cython oldest-supported-numpy
         poetry run python buildpre.py
-        poetry run python build.py build_ext --inplace --force
+        poetry run python build_ext.py build_ext --inplace --force
 
     - name: Install deps
       run: |

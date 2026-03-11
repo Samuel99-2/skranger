@@ -1,9 +1,8 @@
 include LICENSE.txt
 include README.rst
 include CHANGELOG.rst
+include RELEASING.md
 include skranger/*.pxd
 include skranger/*.pyx
 include skranger/*.h
 recursive-include skranger/ranger *
-global-include *.so
-global-include *.pyd
